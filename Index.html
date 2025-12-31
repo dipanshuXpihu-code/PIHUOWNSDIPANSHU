@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Pihu </title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff0f5;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            background: linear-gradient(to bottom right, #ffe4e1, #fce4ec);
+            animation: fadeIn 2s ease-in;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            color: #ff69b4;
+            margin-bottom: 20px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #c71585;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .special {
+            background-color: #fff0f5;
+            color: #ff1493;
+        }
+
+        .special h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .special p {
+            font-size: 1.1em;
+            max-width: 600px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        .memories {
+            background-color: #fce4ec;
+            padding-bottom: 80px;
+        }
+
+        .memories h2 {
+            font-size: 2em;
+            color: #c71585;
+            margin-bottom: 20px;
+        }
+
+        .memories .photos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .memories img {
+            width: 250px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.5s ease, opacity 1s ease;
+            opacity: 0;
+            animation: fadeInImages 1s forwards;
+        }
+
+        .memories img:nth-child(1) { animation-delay: 0.2s; }
+        .memories img:nth-child(2) { animation-delay: 0.6s; }
+        .memories img:nth-child(3) { animation-delay: 1s; }
+
+        .memories img:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        .love-note {
+            background: linear-gradient(to bottom right, #ffe4e1, #ffc0cb);
+            color: #800080;
+            padding: 80px 20px;
+        }
+
+        .love-note h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .love-note p {
+            font-size: 1.2em;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        @keyframes fadeInImages {
+            0% { opacity: 0; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        @media(max-width: 768px) {
+            header h1 { font-size: 2em; }
+            .memories img { width: 80%; height: auto; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Hey lunexa my wifeyyy i love you soo muchhh </h1>
+            <p>You’re the reason my heart smiles every day </p>
+        </div>
+    </header>
+
+    <section class="special">
+        <h2>Why You’re Special To Me</h2>
+        <p>Pihu, you light up my world in ways no one else can. Every laugh, every smile, every little word from you makes my day brighter. I love the way you care, guide, and pamper me. You’re my favorite part of life  – Dipanshu</p>
+    </section>
+
+    <section class="memories">
+        <h2>Our Memories</h2>
+        <div class="photos">
+            <img src="subfolder/photo1.png" alt="Memory 1">
+            <img src="subfolder/photo2.png" alt="Memory 2">
+            <img src="subfolder/photo3.png" alt="Memory 3">
+        </div>
+    </section>
+
+    <section class="love-note">
+        <h2>Love Note</h2>
+        <p>Pihu, happy New Year 2026! May every day bring us closer, filled with love, laughter, and dreams we build together. You’re my heart, my happiness, and forever inspiration  – Dipanshu</p>
+    </section>
+</body>
+</html>
